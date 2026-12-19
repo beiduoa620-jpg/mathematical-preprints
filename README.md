@@ -4,6 +4,18 @@ Research manuscripts by [Siyu Liu](https://orcid.org/0009-0008-3992-4653) and co
 
 ## 2026
 
+<!-- preprint:beiduoa620-jpg/sl3-ccap:begin -->
+### [Completely contractive approximation on noncommutative L^p-spaces of SL₃ lattices](https://github.com/beiduoa620-jpg/sl3-ccap)
+
+**Xudong Lai and Siyu Liu** · Operator algebras · Preliminary Research Manuscript · Not peer reviewed
+
+[PDF](https://github.com/beiduoa620-jpg/sl3-ccap/releases/download/v1.0.0/sl3-ccap-v1.0.0.pdf) · [Hexagon 2612.04201v1](https://hexagonmath.org/2612.04201v1) · [Earlier version on arXiv (2612.13184v1)](https://arxiv.org/abs/2612.13184v1) · [Repository](https://github.com/beiduoa620-jpg/sl3-ccap) · [Release v1.0.0](https://github.com/beiduoa620-jpg/sl3-ccap/releases/tag/v1.0.0) · [Zenodo 10.5281/zenodo.25415129](https://doi.org/10.5281/zenodo.25415129) · [AI disclosure](https://github.com/beiduoa620-jpg/sl3-ccap/blob/v1.0.0/AI_USAGE.md)
+
+**Abstract.** De la Salle asked whether L^p(VN(SL₃(ℤ))) has the completely bounded approximation property (CBAP) for some 2 < p ≤ 4. We prove that it has the completely contractive approximation property (CCAP) for every such p. More generally, let F be a non-discrete local field and Γ a lattice in SL₃(F). For 1 < p < ∞, the operator space approximation property, the CBAP and the CCAP of L^p(VN(Γ)) are equivalent and hold exactly when 4/3 ≤ p ≤ 4. For every discrete subgroup Γ of SL₃(F), a single sequence of finitely supported Fourier multipliers establishes the CCAP throughout this range. We deduce that SL₃(F) has the completely bounded Schur approximation property exactly for 4/3 ≤ p ≤ 4. At p = 4, the approximation theorem shows that the group factors VN(SL₃(ℤ)) and VN(PSLᵣ(ℤ)) are not stably isomorphic for any integer r ≥ 5.
+
+**Current archive** · v1.0.0, 19 December 2026 UTC. The PDF and source match Hexagon 2612.04201v1. At the time of archiving, the authors had submitted v2 to [arXiv](https://arxiv.org/abs/2612.13184), where only v1 was publicly listed.
+<!-- preprint:beiduoa620-jpg/sl3-ccap:end -->
+
 ### [Failure of weak type (1,1) for the lacunary spherical maximal operator](https://github.com/beiduoa620-jpg/lacunary-spherical-maximal)
 
 **Xudong Lai and Siyu Liu** · Harmonic analysis · Preliminary Research Manuscript · Not peer reviewed
