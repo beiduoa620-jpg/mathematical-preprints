@@ -4,6 +4,18 @@ Research manuscripts by [Siyu Liu](https://orcid.org/0009-0008-3992-4653) and co
 
 ## 2026
 
+<!-- preprint:beiduoa620-jpg/exact-divergence-sets:begin -->
+### [Exact Divergence Sets of Fourier Series](https://github.com/beiduoa620-jpg/exact-divergence-sets)
+
+**Xudong Lai and Siyu Liu** · Harmonic analysis · Preliminary Research Manuscript · Not peer reviewed
+
+[PDF](https://github.com/beiduoa620-jpg/exact-divergence-sets/releases/download/v1.0.0/exact-divergence-sets-v1.0.0.pdf) · [Repository](https://github.com/beiduoa620-jpg/exact-divergence-sets) · [Release v1.0.0](https://github.com/beiduoa620-jpg/exact-divergence-sets/releases/tag/v1.0.0) · [AI disclosure](https://github.com/beiduoa620-jpg/exact-divergence-sets/blob/v1.0.0/AI_USAGE.md)
+
+**Abstract.** For an integrable function $f$ on the circle, let $D$ and $K$ denote the divergence and unboundedness sets of its symmetric Fourier partial sums. We characterize $(D,K)$ for continuous real functions by weighted lengths on adjacent arcs and for the disc algebra by an arc density condition. In both classes and in every $L^p$ with $1<p\le\infty$, the possible sets $K$ are precisely the null $G_\delta$ sets. Ul'yanov asked whether every such set $E$ admits a continuous real function with $D=K=E$. The answer is negative even for bounded functions. Indeed, if $f\in L^\infty$ and $K$ is dense in an open arc, every nonempty open subarc contains a nonempty perfect subset of $D\setminus K$. For every null $G_\delta$ set $E$, however, there is a real $f\in\bigcap_{1\le p<\infty}L^p$ with $D=K=E$. The class of divergence sets increases strictly from the disc algebra to continuous real functions and then to bounded real functions. We exhibit both strict inclusions using functions with uniformly bounded partial sums.
+
+**GitHub release** · v1.0.0, 2026-12-22 UTC
+<!-- preprint:beiduoa620-jpg/exact-divergence-sets:end -->
+
 <!-- preprint:beiduoa620-jpg/sl3-ccap:begin -->
 ### [Completely contractive approximation on noncommutative L^p-spaces of SL₃ lattices](https://github.com/beiduoa620-jpg/sl3-ccap)
 
