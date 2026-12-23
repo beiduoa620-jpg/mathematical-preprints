@@ -4,6 +4,20 @@ Research manuscripts by [Siyu Liu](https://orcid.org/0009-0008-3992-4653) and co
 
 ## 2026
 
+<!-- preprint:beiduoa620-jpg/discrete-spherical-maximal-d4:begin -->
+### [The endpoint for the discrete spherical maximal function in four dimensions](https://github.com/beiduoa620-jpg/discrete-spherical-maximal-d4)
+
+**Xudong Lai and Siyu Liu** · Preliminary Research Manuscript · Not peer reviewed
+
+[PDF](https://github.com/beiduoa620-jpg/discrete-spherical-maximal-d4/releases/download/v1.0.0/discrete-spherical-maximal-d4-v1.0.0.pdf) · [Repository](https://github.com/beiduoa620-jpg/discrete-spherical-maximal-d4) · [Release v1.0.0](https://github.com/beiduoa620-jpg/discrete-spherical-maximal-d4/releases/tag/v1.0.0) · [Zenodo 10.5281/zenodo.25558432](https://doi.org/10.5281/zenodo.25558432) · [AI disclosure](https://github.com/beiduoa620-jpg/discrete-spherical-maximal-d4/blob/v1.0.0/AI_USAGE.md)
+
+**Abstract.** On $\mathbb{Z}^4$ we consider probability averages over spheres whose squared radii are positive integers not divisible by four. We prove that the associated maximal function is of weak type $(2,2)$. In particular, the maximal function over odd squared radii is bounded on $\ell^p$ for every $p>2$, as conjectured by Hughes. Our main result is a strong $\ell^2$ estimate for the maximal function obtained by removing one largest summand from each average of a nonnegative function. The proof uses congruences between the squared radii chosen at different centres. These congruences either yield orthogonality on hyperplanes over finite fields or force the chosen squared radii to agree with a quadratic polynomial on a large set of centres. For a nonconstant polynomial $P$, we bound the norm of a finite field operator applied to $f$ in terms of the $\ell^2$ mass of $f$ on the level sets of $P$. For a constant polynomial, we use a fourth moment estimate for Kloosterman sums. We also determine, up to constant factors, the norms of maximal functions with weights depending on the power of two dividing the squared radius.
+
+**GitHub release** · v1.0.0, 2026-12-23 UTC
+
+**Lean** · The Lean 4 project proves the weak type bound for odd squared radii, Theorem 1.1, Corollary 1.2, Proposition 6.1 and Theorem 10.1. Parts of the formal proof follow a different argument from the manuscript. [Details](https://github.com/beiduoa620-jpg/discrete-spherical-maximal-d4/blob/v1.0.0/lean/README.md)
+<!-- preprint:beiduoa620-jpg/discrete-spherical-maximal-d4:end -->
+
 <!-- preprint:beiduoa620-jpg/exact-divergence-sets:begin -->
 ### [Exact Divergence Sets of Fourier Series](https://github.com/beiduoa620-jpg/exact-divergence-sets)
 
